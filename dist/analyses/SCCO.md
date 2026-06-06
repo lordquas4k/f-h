@@ -1,0 +1,73 @@
+Southern Copper Corporation (SCCO)
+Materials — Metals & Mining | Market Cap ~$165B | ~$200/share | June 2026
+
+Step 1 — Snapshot & Business Overview
+Southern Copper Corporation is one of the world's largest integrated copper producers, operating mines, smelters, and refineries across Peru and Mexico. Its Peruvian segment encompasses the Toquepala and Cuajone mine complexes alongside associated smelting, refining, and port infrastructure. The Mexican segment splits between open-pit operations at La Caridad and Buenavista and the underground El Pilar and Santa Barbara complexes. Beyond copper, the company produces meaningful volumes of molybdenum, zinc, silver, and gold, creating a natural revenue hedge when by-product pricing strengthens. SCCO is 88.9% owned by Grupo México, a Mexican conglomerate listed on the Mexican Stock Exchange, with the remaining 11.1% held by the international investment community. sec
+Full year 2025 revenue came in at $13.4B, up 17% from FY2024, with net income of $4.33B, up 28%, and a 32% profit margin. The company occupies a structurally advantaged position in the copper supply chain: fully integrated from mine-face to refined cathode, with cost structures that rank among the lowest globally. Its net cash cost per pound of copper reached as low as $0.42 in recent quarters — one of the lowest figures in the industry — driven in part by high-margin by-product credits. Simply Wall StDcf-model
+SCCO's strategic identity rests on two pillars: operational excellence at existing assets, and a decade-long pipeline of greenfield and brownfield expansion projects intended to more than double production capacity by the mid-2030s. The company's decade-long investment plan surpasses $20.5 billion, with capital spending increasing 29% in the most recent reporting period. That pipeline is the company's primary long-term value driver — and, as of 2026, its most significant source of execution risk. The Motley Fool
+
+Step 2 — Financial Quality, Balance Sheet & Valuation
+SCCO's financial profile is one of the strongest in the global mining universe. Revenue compounded at 15% over three years and 10.9% over five years, reaching $13.42B in 2025 versus $9.9B in 2023. Margins are exceptionally wide: the 32% net profit margin in 2025 expanded from 30% in 2024, driven primarily by higher realized metals prices and operating leverage on largely fixed cost infrastructure. Operating cash flow for the trailing period reached $5.73B, reflecting genuine earnings quality with strong cash conversion. FinanceCharts + 2
+The balance sheet shows total assets of $21.4B against total liabilities of $10.3B, with $6.75B of debt offset by $4.91B in cash, yielding a debt-to-equity ratio of approximately 61%. The EBIT interest coverage ratio stands at 41.3x — effectively making the debt load a non-issue at current earnings levels. ROE is 42.75% and ROIC is 33.04%, confirming that capital is being deployed at exceptional returns within the existing asset base. simplywallStockAnalysis
+Valuation, however, is the critical constraint. The trailing P/E is 36.7x and the forward P/E is 27.7x. EV/EBITDA stands at 20.2x and EV/FCF at 46.6x. FCF yield is approximately 3%, below the company's own five-year average of 4.5%. The P/B ratio of 12.0x is roughly 27% above the three-year average and 48% above the five-year average. By every standard metric SCCO trades at a material premium to its own history and to most mining peers, pricing in a sustained copper bull market and full execution of the project pipeline — a double bet that carries asymmetric downside if either assumption disappoints. StockAnalysisIntellectia.AI
+
+Step 3 — Competitive Positioning & Moat
+SCCO's moat is real, deep, and built on geology rather than brand or network effects. The company claims the world's largest copper ore reserves in the industry, providing a multi-decade resource runway that competitors cannot replicate through capital spending alone. At current production rates, those reserves are estimated to sustain operations for approximately 60 years. Combined with full vertical integration — mining, smelting, refining, and port logistics owned under one roof — SCCO achieves unit economics that make it a structural survivor through any copper price cycle. The $0.42/lb cash cost creates an enormous price cushion versus the global marginal cost of copper production, which sits considerably higher. secDcf-model
+The competitive landscape does include credible peers. Freeport-McMoRan (FCX) operates comparably scale assets in the Americas and has arguably stronger corporate governance given its U.S. domicile and minority-shareholder track record. Antofagasta and Jiangxi Copper compete across similar copper end-markets. However, none match SCCO's reserve base, and few match its cost structure. The key governance caveat is Grupo México's controlling stake, which introduces related-party risk and limits minority shareholder influence — a persistent discount factor that the company has never fully eliminated from its multiple. The moat on the production side is exceptional; the moat against governance-related value leakage is structurally weak. Seeking Alpha
+
+Step 4 — Bull Thesis & Growth Drivers
+Structural copper deficit. Electrification (EVs, power grids, data centers) and energy transition infrastructure are driving demand growth that new supply cannot match at scale. SCCO is among the few producers with the reserve base and technical capacity to add meaningful volume over the next decade.
+Unmatched reserve base and production pipeline. SCCO's pipeline targets production of approximately 1,084,000 tons by end of this decade, accelerating to 1,536,000 tons by 2034 — a roughly 5% CAGR from 2024 levels. No other major copper producer has a comparable organic volume growth profile. TradingView
+Industry-leading cost structure. A cash cost of approximately $0.42/lb positions SCCO in the first decile of the global cost curve, meaning it remains highly profitable even if copper prices retrace materially from current levels.
+Strong financial capacity for self-funded growth. With $4.9B cash, $5.7B operating cash flow, and 41x interest coverage, SCCO can fund its $20.5B investment program without equity dilution or balance sheet stress under most copper price scenarios.
+Q1 2026 earnings momentum. Q1 2026 results showed $4,251.4M in sales and $1,576.9M in net income, reflecting strong copper pricing lifting earnings even as mined volumes softened slightly. Yahoo Finance
+By-product diversification. Molybdenum, zinc, and silver provide meaningful revenue offsets during copper softness, and molybdenum production grew year-over-year in 2025 — enhancing EBITDA margins organically.
+Dividend growth signal. The company recently raised its quarterly dividend to $0.80 per share, signaling management confidence in sustained cash generation through the expansion capex cycle. Simply Wall St
+
+Step 5 — Bear Thesis & Structural Risks
+Tía María permit revocation is a material setback. In March 2026, Peru's Mining Council revoked the $1.8B Tía María permit via Resolution No. 236-2026-MINEM/CM, ordering a fresh technical review of the project that had been authorized only in October 2025. This erases 120,000 tons of annual copper capacity from SCCO's near-term production plan and reintroduces a 15-year pattern of regulatory instability for this specific asset. Mexico Business News
+Geographic concentration amplifies political risk. All of SCCO's Peruvian production sits in a country with chronic political instability, community opposition to mining, and a pending presidential election. The Los Chancas project faces illegal mining incursions that management admits require authorities to "take some actions" — a soft description of a situation with no clear timeline for resolution. The Globe and Mail
+Valuation prices in perfect execution. At 36x trailing earnings and 20x EV/EBITDA, the stock embeds full delivery on a pipeline now demonstrably at risk. A single project delay or sustained copper price pullback would reprice the multiple sharply.
+Grupo México governance overhang. Governance concerns stemming from Grupo México's controlling stake historically led to related-party transactions that benefited the parent at the expense of SCCO minorities. This structural feature permanently caps the premium multiple the market is willing to assign. Seeking Alpha
+Consensus overwhelmingly bearish. According to 17 analysts, the average rating for SCCO is "Sell," with the 12-month price target of approximately $158.91 implying roughly 18% downside from current levels. Multiple banks — Barclays, UBS, Scotiabank, JPMorgan — maintain Underperform/Underweight ratings. StockAnalysis
+2026 production decline. SCCO guidance signals a 4.7% decrease in copper production for 2026, with recovery tied to ongoing project commissioning — now further complicated by the Tía María revocation. The Motley Fool
+Tariff exposure on COMEX-priced volumes. Approximately 40% of copper volumes are priced at COMEX, creating exposure to U.S. import tariff scenarios that could pressure margins and redirect volume flows. tipranks
+
+Step 6 — Analyst Sentiment & Market Flow
+Institutional sentiment is definitively bearish on a valuation basis, representing one of the most consensus-negative setups in the large-cap mining sector. The average rating across 17 analysts is "Sell," with price targets clustering in the $127–$175 range — a consensus that implies meaningful downside from current trading levels around $200. Recent coverage initiations are uniformly cautious: Barclays initiated with Underweight and a $148 target citing "stretched" valuation; UBS raised its target to $145 from $140 while maintaining Sell; Scotiabank kept Underperform at $135; JPMorgan's target sits at $127; Wells Fargo trimmed its Equal Weight target to $171 from $186. StockAnalysisCNN
+Corporate insider sentiment is also negative, with an increase in insider selling activity relative to earlier in the year across 44 tracked insiders. That said, short interest remains modest at roughly 1.4% of float, suggesting the bearish case is expressed more through underweight positioning than active short selling — which limits potential forced covering dynamics in a rally. The stock's 52-week performance of approximately +125% has left the equity trading at levels where the bull-to-bear reward ratio is deeply asymmetric for new buyers, even those who accept the structural copper thesis. tipranks
+
+Step 7 — Scenario-Based Valuation & Return Framework
+Bear Case: $100 — Copper mean-reversion to $3.50/lb, Tía María and Los Chancas both indefinitely delayed, multiple compression to 20x trailing earnings on a structurally weaker growth profile.
+Base Case: $155 — Copper holds at $4.00–4.50/lb, Tía María resolved within 18–24 months, Los Chancas delayed but advancing, multiple stabilizes at 28x forward earnings with the pipeline partially discounted. Broadly consistent with analyst consensus.
+Bull Case: $230 — Copper sustains $5.00+/lb driven by AI infrastructure and electrification demand, Tía María re-permitted and construction resumes on schedule, Michiquillay advances without disruption, pipeline re-rated at full growth multiple.
+Accumulation Zone
+
+Step 8 — Scorecard & Composite Rating
+Conviction Level: Selective / Cautious Investment Stance: SCCO owns exceptional assets and a genuine structural growth story, but at current prices the equity fully discounts that story while project execution has just demonstrated its fragility — the setup favors patience over conviction.
+
+Step 9 — Investment Thesis & Invalidation Triggers
+Thesis
+Southern Copper is among the highest-quality copper businesses in the world by any operational metric. The reserve base is unmatched, the cost structure is elite, and the demand backdrop — driven by electrification, AI data center buildout, and grid modernization — supports a structurally tight copper market for the better part of this decade. In a commodity bull market with genuine supply constraints, SCCO is the type of asset that deserves a premium multiple. The core long-term argument is valid.
+The problem is timing and price. The stock's 125%+ twelve-month rally has priced in not just the quality of the existing business but near-perfect execution of a $20.5B, decade-long expansion program. The Tía María permit revocation in March 2026 is precisely the kind of event that stress-tests that embedded assumption — and it has failed the first test. Peru's regulatory environment has now reasserted the pattern that defined SCCO's project pipeline for 15 years: ambitious plans, repeated permitting setbacks, and community/political opposition that is structurally difficult to resolve. With 17 sell-side analysts averaging a price target roughly 20% below current levels and insider selling accelerating, the market is signaling that the growth premium has been more than fully awarded.
+The asymmetric entry for SCCO lies in the $115–$145 range, where the stock would price in existing earnings power without project optionality, and where the risk/reward turns genuinely favorable for a three-to-five-year hold through the pipeline ramp. At current levels near $200, the most probable outcome is underperformance relative to both the copper complex and the broader market, with downside scenarios more severe than upside scenarios.
+Invalidation Triggers
+Tía María construction permit reinstated and confirmed active construction resumes at scale — would restore the 120kt annual production estimate and partially re-rate the growth multiple.
+Copper price sustained above $5.50/lb for two or more quarters, compressing the forward P/E through earnings acceleration rather than further multiple expansion.
+Los Chancas illegal mining incursion resolved by Peruvian authorities, with a credible construction timeline published.
+Grupo México executes a secondary offering or governance reform that materially reduces the related-party risk discount, attracting institutional buyers currently excluded by ESG or governance mandates.
+
+
+---SEAM-DATA---
+ticker: SCCO
+company: Southern Copper Corporation
+sector: Materials — Metals & Mining
+score: 5.9
+conviction: High
+stance: Watch
+price: 200
+accum_zone_low: 115
+accum_zone_high: 170
+date: 2026-06-04
+notes: SCCO owns exceptional assets and a genuine structural growth story, but at current prices the equity fully discounts that story
+---END---

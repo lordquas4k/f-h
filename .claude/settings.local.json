@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(run)",
+      "Bash(streamlit run *)",
+      "PowerShell(python -m streamlit run \"C:\\\\Users\\\\linne\\\\OneDrive\\\\Dokument\\\\Claude Code Projects\\\\fundamentals-hub\\\\app.py\")",
+      "PowerShell([Environment]::GetFolderPath\\(\"Desktop\"\\))",
+      "mcp__signa__get_health",
+      "PowerShell(npm *)",
+      "Bash(python3 *)",
+      "Bash(python add_all_stocks.py)",
+      "Bash(curl *)",
+      "Bash(node -e ' *)",
+      "mcp__signa__get_quote",
+      "mcp__signa__get_signal",
+      "mcp__signa__get_fundamentals",
+      "mcp__signa__get_options_flow",
+      "mcp__signa__get_history",
+      "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\('react-markdown:', p.dependencies['react-markdown'] ?? 'NOT INSTALLED'\\)\")",
+      "mcp__signa__get_dark_pool",
+      "Bash(npm run *)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(npm install *)",
+      "Bash(python -c \"import sys,json; p=json.load\\(sys.stdin\\); print\\('version:', p['version']\\); print\\('main:', p.get\\('main','none'\\)\\); print\\('module:', p.get\\('module','none'\\)\\)\")",
+      "Bash(python -c \"import sys,json; p=json.load\\(sys.stdin\\); print\\('version:', p['version']\\); print\\('main:', p.get\\('main','none'\\)\\); print\\('exports:', list\\(p.get\\('exports',{}\\).keys\\(\\)\\)[:5] if p.get\\('exports'\\) else 'none'\\)\")",
+      "Bash(node -e \"const i = require\\('./node_modules/indicatorts/dist/cjs/index.js'\\); const keys = Object.keys\\(i\\); console.log\\('total exports:', keys.length\\); console.log\\('ema exists:', typeof i.ema\\); console.log\\('Ema exists:', typeof i.Ema\\); const sample = keys.filter\\(k => ['ema','rsi','macd','sma','bollingerBands','Ema','Rsi','Macd'].includes\\(k\\)\\); console.log\\('key indicators:', sample\\); const r = i.ema\\(3, [1,2,3,4,5,6,7,8,9,10]\\); console.log\\('ema\\(3\\) result:', r.map\\(v => v?.toFixed\\(2\\)\\)\\)\")"
+    ]
+  }
+}
